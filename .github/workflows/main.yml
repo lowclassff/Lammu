@@ -33,4 +33,6 @@ jobs:
 
     - run: Set-LocalUser -Name "runneradmin" -Password (ConvertTo-SecureString -AsPlainText "P@ssw0rd!" -Force)
 
-    
+    - name: Pinggy Tunnel 
+
+      run: ssh -p 443 -R0:localhost:3389 tcp@free.pinggy.io
